@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy — My Nudge</title>
-  <meta name="description" content="Privacy Policy for My Nudge, an offline water-intake reminder app for Android.">
+  <meta name="description" content="Privacy Policy for My Nudge, an offline water and reminders app for Android.">
   <style>
     :root {
       --bg: #ffffff; --fg: #1d2330; --muted: #5b6475; --line: #e3e7ee;
@@ -39,15 +39,17 @@
 <main>
 
   <h1>Privacy Policy — My Nudge</h1>
-  <p class="meta">Effective date: 15 November 2026 &nbsp;·&nbsp; Applies to all versions of the My Nudge Android app (package <code>com.mynudge</code>)</p>
+  <p class="meta">Effective date: 30 November 2026 &nbsp;·&nbsp; Applies to all versions of the My Nudge Android app (package <code>com.mynudge</code>)</p>
 
   <div class="box">
     <strong>In short</strong>
     <ul>
       <li>Everything you enter in My Nudge stays on your phone. We never receive it.</li>
       <li>The app has no account, no ads, no analytics, no crash reporting and no internet access.</li>
-      <li>We do not sell, rent or share personal information.</li>
-      <li>You can delete your data at any time in the app, or by uninstalling it.</li>
+      <li>Place reminders use your location only after you agree, only to tell when you arrive at or leave a place you saved, and the app never keeps a history of where you have been. They rely on Google Play services on your phone.</li>
+      <li>If you add a widget or the Quick Settings tile, today’s water total can be seen on your Home screen and in Quick Settings, including while your phone is locked.</li>
+      <li>Your water history leaves the app only if you export it yourself, after your fingerprint, face or PIN.</li>
+      <li>We do not sell, rent or share personal information. You can delete your data at any time in the app, or by uninstalling it.</li>
     </ul>
   </div>
 
@@ -57,12 +59,13 @@
       <li><a href="#stored">Information stored on your device</a></li>
       <li><a href="#not-collected">Information we do not collect</a></li>
       <li><a href="#use">How the app uses your information</a></li>
+      <li><a href="#location">Place reminders and your location</a></li>
       <li><a href="#outside">Information handled outside the app</a></li>
       <li><a href="#sharing">Sharing and sale of information</a></li>
       <li><a href="#permissions">Device permissions</a></li>
-      <li><a href="#lockscreen">Reminders and your lock screen</a></li>
+      <li><a href="#lockscreen">Notifications, widgets and your lock screen</a></li>
       <li><a href="#delete">Keeping and deleting your data</a></li>
-      <li><a href="#backups">Backups and changing phones</a></li>
+      <li><a href="#backups">Export, backups and changing phones</a></li>
       <li><a href="#security">Security</a></li>
       <li><a href="#children">Children</a></li>
       <li><a href="#rights">Your rights</a></li>
@@ -76,20 +79,27 @@
   <p>My Nudge is developed and published by Ranjith Arimbra, an independent developer based in India (“we”, “us”, “our”). This policy explains what information the My Nudge app (“the app”) handles, where it is kept, and the choices you have. It should be read together with our <a href="terms.html">Terms of Use</a>.</p>
 
   <h2 id="stored">2. Information stored on your device</h2>
-  <p>When you use the app, it saves the following information in the app’s private storage on your device:</p>
+  <p>When you use the app, it saves the following in the app’s private storage on your device:</p>
   <ul>
-    <li><strong>Drink records</strong> — the amount and time of each drink you log.</li>
-    <li><strong>Daily goal</strong> — the intake target you set.</li>
-    <li><strong>Reminder settings</strong> — when and how often you want to be reminded.</li>
-    <li><strong>App preferences</strong> — settings such as units and display options.</li>
+    <li><strong>Water entries</strong>: the amount, time, time zone and date of each drink you log.</li>
+    <li><strong>Goals</strong>: your daily goal and earlier goals, so your history stays accurate.</li>
+    <li><strong>Water nudge settings</strong>: whether nudges are on, how often, your active hours, quiet break, snooze length and tone, and the time of the next planned nudge.</li>
+    <li><strong>Your name, if you choose to enter one</strong>: used only for the greeting on the Home screen.</li>
+    <li><strong>Reminders you create</strong>: each reminder’s title, optional note, date and time or place, arrive or leave, distance, repeat setting, whether it is paused, snoozed or done, and whether its title may appear in a notification.</li>
+    <li><strong>Places you save</strong> (up to 20): each place’s name, its map point (latitude and longitude) and the distance around it.</li>
+    <li><strong>Your location consent</strong>: whether you agreed to location use for place reminders, and when.</li>
+    <li><strong>Your acceptance of our Terms of Use</strong>: the version you accepted.</li>
+    <li><strong>Preferences</strong>: units, cup sizes, theme and mode, wallpaper colours, and whether amounts are hidden on the lock screen.</li>
+    <li><strong>Small technical records</strong>: for example, whether setup is finished.</li>
   </ul>
-  <p>This information never leaves your device through the app. It is not sent to us or to anyone else, and we have no way to see it.</p>
+  <p>The widgets and the Quick Settings tile read from this same storage. This information never leaves your device through the app, except a water export that you start yourself (section 11). It is not sent to us or to anyone else, and we have no way to see it.</p>
 
   <h2 id="not-collected">3. Information we do not collect</h2>
   <p>The app does not collect, receive or store on any server:</p>
   <ul>
-    <li>your name, email address, phone number or any account details (the app has no accounts);</li>
-    <li>your location, contacts, photos, files, camera or microphone;</li>
+    <li>your name, email address, phone number or any account details (the app has no accounts, and a name you enter stays on your phone);</li>
+    <li>a history of your location: the app does not record where you have been or when, and keeps only the places you choose to save;</li>
+    <li>your contacts, photos, files, camera or microphone;</li>
     <li>your advertising ID or any other device identifier;</li>
     <li>usage statistics, analytics, crash reports or diagnostics.</li>
   </ul>
@@ -98,14 +108,31 @@
   <h2 id="use">4. How the app uses your information</h2>
   <p>The information described in section 2 is used only on your device, and only to:</p>
   <ul>
-    <li>show your progress towards your daily goal and your recent history;</li>
-    <li>schedule and show the reminders you have set;</li>
+    <li>show your progress towards your daily goal and your history;</li>
+    <li>schedule and show your water nudges and the reminders you create;</li>
+    <li>tell when you arrive at or leave a place you saved, for place reminders (section 5);</li>
+    <li>show your progress in the widgets and the Quick Settings tile;</li>
+    <li>create an export file when you ask for one;</li>
     <li>remember your settings between sessions.</li>
   </ul>
   <p>We do not use your information for profiling, automated decision-making, advertising or any other purpose.</p>
 
-  <h2 id="outside">5. Information handled outside the app</h2>
+  <h2 id="location">5. Place reminders and your location</h2>
+  <p>Place reminders are optional. The app uses your location only if you agree to it in the app and give Android’s location permission, including “Allow all the time”, and only while place reminders are on.</p>
+  <ul>
+    <li><strong>Saving a place.</strong> When you tap “Use my current location”, the app reads your location once and saves it as that place’s map point. You can also paste coordinates instead.</li>
+    <li><strong>Arriving and leaving.</strong> The app asks Android, through Google Play services, to watch the areas around your saved places. Android tells the app only when you enter or leave one of those areas, even when the app is closed. The app does not track your position in between.</li>
+    <li><strong>No location history.</strong> The app does not keep a record of where you have been. Your location is never sent to us.</li>
+    <li><strong>Withdrawing.</strong> You can withdraw your consent at any time in Settings › Place reminders › Location consent. Place reminders then turn off and the app stops using your location. Your saved places stay on your phone until you delete them with “Delete all place data”. You can also remove the location permission in Android settings.</li>
+  </ul>
+  <p>Time reminders and water nudges never use your location.</p>
+
+  <h2 id="outside">6. Information handled outside the app</h2>
   <p>A few things happen outside the app. In each case, the provider handles information under its own privacy policy, not this one.</p>
+  <h3>Google Play services and location</h3>
+  <p>Place reminders use Google Play services on your phone to find your location and to watch your saved places. To work reliably they need Google Location Accuracy, which uses Wi-Fi, mobile networks and sensors in addition to GPS. If Location Accuracy is on, Google may collect location data to improve location-based services, as described in the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>. This is a phone setting controlled by you and Google; My Nudge does not receive this data. You can turn Location Accuracy off in Android’s location settings, but place reminders may then stop working.</p>
+  <h3>Exports you share</h3>
+  <p>If you export your water history, Android’s share sheet hands the file to the app or service you choose, such as email or a file manager. From then on, that app or service handles the file under its own policy. See section 11 for what the file contains.</p>
   <h3>If you email us</h3>
   <p>If you contact us at <a href="mailto:mynudgesupport@gmail.com">mynudgesupport@gmail.com</a>, we receive your email address and whatever you choose to include in your message. We use it only to reply to you and resolve your request. We keep support emails for up to 12 months after your request is resolved, unless we need to keep them longer to comply with the law, and then delete them. Our email is provided by Google (Gmail).</p>
   <h3>Google Play</h3>
@@ -113,51 +140,64 @@
   <h3>This website</h3>
   <p>This policy and our Terms are hosted on GitHub Pages. When you open these pages, GitHub may log technical information such as your IP address, as described in the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub Privacy Statement</a>. We do not use cookies or analytics on these pages.</p>
 
-  <h2 id="sharing">6. Sharing and sale of information</h2>
-  <p>We do not sell, rent, trade or share personal information with anyone, and the app has no feature for uploading or sharing your records. The only information we ever hold is support email correspondence. We will disclose that only if required by law, for example in response to a valid order of a court or government authority.</p>
+  <h2 id="sharing">7. Sharing and sale of information</h2>
+  <p>We do not sell, rent, trade or share personal information with anyone. Your records leave the app only when you export your water history and choose where to send it. The only information we ever hold is support email correspondence. We will disclose that only if required by law, for example in response to a valid order of a court or government authority.</p>
 
-  <h2 id="permissions">7. Device permissions</h2>
-  <p>The app requests only the permissions it needs to deliver reminders. It does <strong>not</strong> request internet access.</p>
-  <!-- VERIFY each row against the merged AndroidManifest of the release build; remove any row the app does not use. -->
+  <h2 id="permissions">8. Device permissions</h2>
+  <p>The app requests only the permissions it needs. It does not request internet access.</p>
   <table>
     <tr><th>Permission</th><th>Why it is needed</th></tr>
-    <tr><td>Notifications</td><td>To show your hydration reminders. You can turn this off at any time in Android settings.</td></tr>
-    <tr><td>Run at startup</td><td>To restore your scheduled reminders after your phone restarts.</td></tr>
-    <tr><td>Alarms &amp; reminders</td><td>To deliver reminders at the times you choose.</td></tr>
+    <tr><td>Notifications</td><td>To show your water nudges and your reminders. The app asks only after showing you what a nudge looks like. You can turn this off at any time in Android settings.</td></tr>
+    <tr><td>Alarms &amp; reminders</td><td>To deliver nudges and reminders at the times you choose. If you don’t allow it, they may arrive a few minutes late.</td></tr>
+    <tr><td>Run at startup</td><td>To restore your scheduled nudges, reminders and place reminders after your phone restarts or the app updates.</td></tr>
+    <tr><td>Location (precise)</td><td>Only for place reminders: to save your current location as a place and to tell when you arrive at or leave a saved place. Asked only after you agree to location use in the app.</td></tr>
+    <tr><td>Location in the background (“Allow all the time”)</td><td>Only for place reminders, so Android can tell the app you arrived or left while the app is closed. Without it, place reminders cannot work; time reminders and water nudges are not affected.</td></tr>
+    <tr><td>Fingerprint, face or screen lock</td><td>Not a permission you grant: the app asks Android to confirm it’s you before exporting your water history or deleting all data. The app never sees your fingerprint, face or PIN.</td></tr>
   </table>
 
-  <h2 id="lockscreen">8. Reminders and your lock screen</h2>
-  <p>Reminders are scheduled by Android on your device. Reminder text is generic and does not show your daily totals. Depending on your lock-screen settings, anyone with physical access to your phone may be able to see a reminder or tap its actions (such as Add or Snooze). You can control this in Android’s notification and lock-screen settings.</p>
+  <h2 id="lockscreen">9. Notifications, widgets and your lock screen</h2>
+  <ul>
+    <li><strong>Water nudges</strong> say “Time for a glass of water” and never show your totals.</li>
+    <li><strong>Your reminders</strong> show only “Reminder” unless you turn on “Show the title in the notification” for that reminder. Notes and place names never appear in a notification.</li>
+    <li><strong>Notification buttons</strong> such as “+ 250 ml”, “Snooze” or “Done” may work from the lock screen, depending on your Android lock-screen settings.</li>
+    <li><strong>Widgets</strong> show today’s total, your goal and the time of your next nudge on your Home screen. On a lock-screen widget page (where Android offers one), turning on “Hide amounts on lock screen” shows only the water level.</li>
+    <li><strong>The Quick Settings tile</strong> shows today’s total and adds a drink when tapped. Quick Settings can be opened on a locked phone, depending on your Android settings.</li>
+  </ul>
+  <p>Anyone with physical access to your phone may be able to see this information. You can control it in Android’s notification, lock-screen and Quick Settings options, and by removing widgets or the tile.</p>
 
-  <h2 id="delete">9. Keeping and deleting your data</h2>
+  <h2 id="delete">10. Keeping and deleting your data</h2>
   <p>Your data stays on your device until you delete it. You can:</p>
   <ul>
-    <li>delete individual drinks from the Today screen;</li>
-    <li>erase all app data using <strong>Delete all data</strong> in Settings;</li>
+    <li>delete individual drinks from Water today or from a day in History;</li>
+    <li>delete reminders one at a time, or all at once from the Reminders menu;</li>
+    <li>delete a saved place, or all places with “Delete all place data” in Settings › Place reminders;</li>
+    <li>withdraw your location consent (section 5);</li>
+    <li>erase all app data, including your name, reminders, places and consent, with “Delete all data” in Settings › Privacy &amp; data, which asks for your fingerprint, face or PIN first if your phone has a screen lock;</li>
     <li>uninstall the app, or clear its storage in Android settings, which permanently removes all of its data.</li>
   </ul>
-  <p>Because we never receive your app data, we cannot view, recover or delete it for you, and deleted data cannot be restored.</p>
+  <p>Because we never receive your app data, we cannot view, recover or delete it for you, and deleted data cannot be restored. Files you have already exported and shared are outside the app and are not deleted.</p>
 
-  <h2 id="backups">10. Backups and changing phones</h2>
-  <p>The app does not back up your data to any server, and it does not offer export, import or cloud restore. If you change or reset your phone, your records will not be carried over.</p>
+  <h2 id="backups">11. Export, backups and changing phones</h2>
+  <p><strong>Export.</strong> In History or Settings you can export your water history as a CSV file, after your fingerprint, face or PIN. The file contains, for each drink, its date, time, time zone, a UTC timestamp and the amount in ml, plus the app version. It does not contain your name, notes, reminders, places or settings. A temporary copy is kept in the app’s private storage so Android can hand it to the app you choose.</p>
+  <p><strong>Backups.</strong> The app excludes all of its data from Google’s cloud backup and from phone-to-phone transfer, and it has no server of its own. If you change or reset your phone, your records, reminders and places will not be carried over. The app does not import files.</p>
 
-  <h2 id="security">11. Security</h2>
-  <p>Your data is kept in the app’s private storage, which other apps cannot normally access. The app does not add its own encryption; it relies on Android’s built-in protections. To keep your data safe, use a screen lock and keep your device updated. No method of storage is completely secure, but because the app sends nothing over the internet, your records are not exposed to network-based risks from the app.</p>
+  <h2 id="security">12. Security</h2>
+  <p>Your data is kept in the app’s private storage, which other apps cannot normally access. The app does not add its own encryption; it relies on Android’s built-in protections. Exporting and deleting all data ask Android to confirm it’s you first. To keep your data safe, use a screen lock and keep your device updated. No method of storage is completely secure, but because the app sends nothing over the internet, your records are not exposed to network-based risks from the app.</p>
 
-  <h2 id="children">12. Children</h2>
-  <p>My Nudge is intended for a general audience and is not directed at children under 13. The app does not collect personal information from anyone, including children. Users under 18 should use the app with the involvement of a parent or guardian. If you believe a child has sent us personal information by email, contact us and we will delete it.</p>
+  <h2 id="children">13. Children</h2>
+  <p>My Nudge is intended for a general audience and is not directed at children under 13. The app does not collect personal information from anyone, including children. Users under 18 should use the app, and in particular place reminders, which use location, only with the involvement of a parent or guardian. If you believe a child has sent us personal information by email, contact us and we will delete it.</p>
 
-  <h2 id="rights">13. Your rights</h2>
-  <p>Since your app data stays on your device, you already have full control over it: you can view, edit and delete it at any time, as described in section 9.</p>
+  <h2 id="rights">14. Your rights</h2>
+  <p>Since your app data stays on your device, you already have full control over it: you can view, edit, export and delete it at any time, and withdraw your location consent, as described in sections 5, 10 and 11.</p>
   <p>Depending on where you live — for example under India’s Digital Personal Data Protection Act, 2023, the EU or UK General Data Protection Regulation, or US state privacy laws — you may have rights to access, correct or erase personal information we hold about you, to withdraw consent, to nominate another person to exercise your rights, and to complain to a data protection authority. In practice, the only personal information we may hold is support email correspondence. To make a request, email <a href="mailto:mynudgesupport@gmail.com">mynudgesupport@gmail.com</a>. We will respond within 30 days and will not discriminate against you for exercising your rights.</p>
 
-  <h2 id="health">14. Health information</h2>
-  <p>Your drink records are kept only on your device and are never received by us. My Nudge is a general wellness tool, not a medical device, and does not provide medical advice. See the health section of our <a href="terms.html#health">Terms of Use</a>.</p>
+  <h2 id="health">15. Health information</h2>
+  <p>Your water entries are kept only on your device and are never received by us. My Nudge is a general wellness tool, not a medical device, and does not provide medical advice. See the health section of our <a href="terms.html#health">Terms of Use</a>.</p>
 
-  <h2 id="changes">15. Changes to this policy</h2>
+  <h2 id="changes">16. Changes to this policy</h2>
   <p>We will review this policy before releasing any change to how the app handles information — for example, adding internet access, accounts or third-party services. When we change this policy, we will update the effective date at the top of this page and, for significant changes, mention it in the app’s update notes on Google Play. Please check this page from time to time.</p>
 
-  <h2 id="contact">16. Contact and grievances</h2>
+  <h2 id="contact">17. Contact and grievances</h2>
   <p>For any questions, requests or complaints about this policy or your information, contact:</p>
   <p><strong>Ranjith Arimbra</strong> (developer and grievance contact for My Nudge)<br>
     Bengaluru, Karnataka, India<br>
